@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
+- Tên nhóm : 3115
 - Mã nhóm dùng cho evalkit và giao diện
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
